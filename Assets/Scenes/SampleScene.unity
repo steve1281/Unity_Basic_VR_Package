@@ -1277,6 +1277,7 @@ GameObject:
   - component: {fileID: 800624397}
   - component: {fileID: 800624398}
   - component: {fileID: 800624399}
+  - component: {fileID: 800624400}
   m_Layer: 0
   m_Name: VR Player
   m_TagString: Untagged
@@ -1345,6 +1346,20 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0.675, z: 0}
+--- !u!114 &800624400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 800624396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 017c5e3933235514c9520e1dace2a4b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Inputs.InputActionManager
+  m_ActionAssets:
+  - {fileID: -944628639613478452, guid: c348712bda248c246b8c49b3db54643f, type: 3}
 --- !u!1 &825326120
 GameObject:
   m_ObjectHideFlags: 0
