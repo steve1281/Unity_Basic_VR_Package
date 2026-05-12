@@ -474,6 +474,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5886297361758526343, guid: 556256e0d8e91074d87ec30924303044, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5886297361758526343, guid: 556256e0d8e91074d87ec30924303044, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8575721493193043681, guid: 556256e0d8e91074d87ec30924303044, type: 3}
       propertyPath: m_Name
       value: VR Player
